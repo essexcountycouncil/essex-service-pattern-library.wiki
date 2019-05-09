@@ -1,5 +1,5 @@
 [Home](https://github.com/wearefuturegov/essex-service-pattern-library/wiki)
-1. [Check something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
+- [Check something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
 + [Check something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
-2. [Other pattern](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/other-pattern)
-3. [Another pattern](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/another-pattern)
+- [Other pattern](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/other-pattern)
+- [Another pattern](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/another-pattern)
