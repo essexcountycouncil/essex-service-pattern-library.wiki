@@ -1,0 +1,1 @@
+This page is for explaining how the pattern library works and other related things like the essex design system
