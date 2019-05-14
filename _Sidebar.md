@@ -33,10 +33,6 @@
 
 ***
 
-[Another pattern](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/another-pattern)
-
-***
-
 **Other Pages:**
 - [How to use this library](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/how-to-use-this-library)
 - [Essex Design System](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/essex-design-system)
