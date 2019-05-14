@@ -1,5 +1,7 @@
 [Home](https://github.com/wearefuturegov/essex-service-pattern-library/wiki)
 
+***
+
 **Level 1 Patterns:**
 
 [Check something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
