@@ -1,1 +1,9 @@
-Request something
+Level: 1
+
+RAG rating:<br/>
+<img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" />
+
+Research rating:<br/>
+<img src="images/pattern_ratings/research_rating_0.png" height="45" alt="No research" />
+
+[See this page to find out more about how the pattern rating works](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Rating-service-patterns)
