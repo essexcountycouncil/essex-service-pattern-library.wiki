@@ -1,3 +1,6 @@
+# What it is
+It enables a person who needs to look up information and understand if it applies to them or their circumstances. The information might be about eligibility, status, location etc. When an eligibility check can be done autonomously, it should be considered as part of this pattern.  
+
 Level: 1
 
 RAG rating:<br/>
@@ -7,11 +10,6 @@ Research rating:<br/>
 <img src="images/pattern_ratings/research_rating_0.png" height="45" alt="No research" />
 
 [See this page to find out more about how the pattern rating works](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Rating-service-patterns)
-
-# What it is
-It enables a person who needs to look up information and understand if it applies to them or their circumstances. The information might be about eligibility, status, location etc. When an eligibility check can be done autonomously, it should be considered as part of this pattern.  
-
-Pattern level: One 
 
 # When to use this pattern
 
