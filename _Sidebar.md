@@ -3,9 +3,9 @@
 **Level 1 Patterns:**
 
 [Check something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
-- [Senario 1](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-1)
-- [Senario 2](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-2)
-- [Senario 3](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-3)
+* [Senario 1](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-1)
+* [Senario 2](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-2)
+* [Senario 3](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-3)
 
 [Register something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
 
