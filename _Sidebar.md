@@ -8,16 +8,23 @@
 - [Senario 3](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-3)
 
 [Register something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
+
 [Tell something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
+
 [Apply for something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
+
 [Book something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
+
 [Request something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
+
 [Update something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
 
 **Level 2 Patterns**
 
 [Fill in something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
+
 [Send something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
+
 [Pay something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
 
 ***
