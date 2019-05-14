@@ -1,6 +1,6 @@
 [Home](https://github.com/wearefuturegov/essex-service-pattern-library/wiki)
 
-**Level 1 Patterns**
+**Level 1 Patterns:**
 
 [Check something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
 - [Senario 1](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-1)
@@ -21,7 +21,7 @@
 
 ***
 
-**Level 2 Patterns**
+**Level 2 Patterns:**
 
 [Fill in something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
 
