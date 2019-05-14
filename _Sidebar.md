@@ -19,6 +19,8 @@
 
 [Update something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
 
+***
+
 **Level 2 Patterns**
 
 [Fill in something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
