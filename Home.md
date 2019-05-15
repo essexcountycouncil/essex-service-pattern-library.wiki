@@ -20,9 +20,9 @@ Registering a birth or death, reporting a problem on the road, applying for a pe
 
 Learn more about the design of service patterns and this library:
 
-- About the service pattern library  
-- Service pattern levels 
-- The future of the library 
+- [About the service pattern library](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/About-the-service-pattern-library)
+- [Service pattern levels](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/service-pattern-levels)
+- [The future of the library](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/About-the-service-pattern-library#header3)
 - Pattern development and ratings 
   
 
