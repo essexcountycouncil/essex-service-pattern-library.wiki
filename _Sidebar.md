@@ -5,9 +5,9 @@
 **Level 1 Patterns:**
 
 [Check something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/check-something)
-* [Senario 1](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-1)
-* [Senario 2](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-2)
-* [Senario 3](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-3)
+* [Check before using a service](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Check-before-using-a-service)
+* [Check to find something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Check-to-find-something)
+* [Check to understand something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Check-to-understand-something)
 
 [Register for something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/register-for-something)
 
