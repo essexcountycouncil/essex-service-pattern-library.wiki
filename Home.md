@@ -26,7 +26,7 @@ Learn more about the design of service patterns and this library:
 - [Pattern development and ratings](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Pattern-development-and-ratings)
 
 
-When designing a new service based on the guidelines from this pattern library, use the - [Essex Design System](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/essex-design-system) for designing digital services.
+When designing a new service based on the guidelines from this pattern library, use the [Essex Design System](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/essex-design-system) for designing digital services.
 
   
 
