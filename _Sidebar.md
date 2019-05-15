@@ -36,7 +36,6 @@
 **About the service pattern library:**
 - [About the service pattern library](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/About-the-service-pattern-library)
 - [Service pattern levels](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/service-pattern-levels)
-- [How pattern ratings work](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Rating-service-patterns)
 
 ***
 
