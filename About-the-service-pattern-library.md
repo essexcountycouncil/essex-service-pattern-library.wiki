@@ -51,3 +51,5 @@ Each pattern within this library applies to transactional user facing services a
 ### The future of this pattern library
 
 This is the first iteration of this Service Pattern Library, while it is hosted on a Github Wiki for now for development, in the future it could be developed into a standalone website or integrated into a single site with the Essex Design System.
+
+**How the pattern library could look:**
