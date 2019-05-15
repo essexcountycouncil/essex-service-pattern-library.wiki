@@ -1,5 +1,7 @@
-## # The Check pattern enables a person who needs to look up information and understand if it applies to them or helps them find something. The information might be about eligibility, status or location. 
-## # This pattern helps people make decisions early on before they engage with a service and keeps them up to date after they have used a service. 
+# What it is
+The act of booking things such as a room, an item, a person’s time. 
+In the majority of the cases, by booking, a specific date and time is usually selected.
+
 
 Level: 1
 
