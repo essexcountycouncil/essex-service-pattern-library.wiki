@@ -56,6 +56,7 @@ Use maps when location and visual spatial data is key for the user to be able to
 
 ## Related patterns and interdependencies
 [Tell something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/tell-something)
+
 [Apply for something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/apply-for-something)
 
 <br/>
