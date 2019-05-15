@@ -37,6 +37,8 @@ Types of scenarios where the pattern applies:
     1. Check the risk or potential of something 
     2. Check the status or progress of something
 
+<br/>
+
 ## Technical platforms involved
 
 ### Website 
@@ -55,6 +57,7 @@ Use maps when location and visual spatial data is key for the user to be able to
 [Tell something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/tell-something)
 [Apply for something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/apply-for-something)
 
+<br/>
 
 ## Related research
 
@@ -62,6 +65,7 @@ Research and resources used and referenced for this pattern development:
 
 [GOV.UK Check a service is suitable for me pattern](https://design-system.service.gov.uk/patterns/check-a-service-is-suitable/)
 
+<br/>
 
 ## Discuss this pattern or report an issue
 
