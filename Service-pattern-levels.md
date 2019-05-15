@@ -6,7 +6,7 @@ We identified and defined three levels of service patterns:
 - Building Blocks - Level 2 
 - Building Blocks  - Level 3
 
-<img src="images/patternlevel1.png" alt="How the pattern levels work" width="250" />
+<img src="images/patternlevel1.png" alt="How the pattern levels work" width="500" />
 
 ### Service Pattern (Level 1)
 
@@ -40,4 +40,4 @@ Using this example, we now know that you have to register for an account on an E
 
 ### Example
 
-<img src="images/patternlevel2.png" alt="Apply for a school place example pattern levels" width="250" />
+<img src="images/patternlevel2.png" alt="Apply for a school place example pattern levels" width="500" />
