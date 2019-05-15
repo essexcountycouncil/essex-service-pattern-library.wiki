@@ -24,6 +24,10 @@ Learn more about the design of service patterns and this library:
 - [Service pattern levels](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/service-pattern-levels)
 - [The future of the library](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/About-the-service-pattern-library#The-future-of-this-pattern-library)
 - [Pattern development and ratings](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Pattern-development-and-ratings)
+
+
+When designing a new service based on the guidelines from this pattern library, use the - [Essex Design System](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/essex-design-system) for designing digital services.
+
   
 
 ### Where this work started
