@@ -1,6 +1,6 @@
 In order to keep track of the development of this pattern library we have designed a rating system for the patterns. This could be applied to individual scenarios within each pattern, or to the pattern itself. 
 
-There are two ratings to track the development of the pattern. 
+There are two ratings to track the development of the pattern:
 
 **A “RAG” rating (red, amber, green) for development of pattern itself**
 Red indicates that the pattern has not started development yet 
@@ -10,7 +10,7 @@ Amber indicates that the pattern is in development or has reached an initial com
 Green indicates that the pattern has been developed, iterated and tested. It should be green when the research and testing has thoroughly proven the pattern, there should also be live services using this pattern. Green does not mean that the pattern is complete, as it will continue to iterate with further use.
 <p align="center"><img src="images/pattern_ratings/pattern_rating_3_green.png" width="45" alt="Green rating" /></p>
 
-
+<br/>
 
 **A status of the evidence and research for the pattern. The status of the pattern for the testing and research is given a rating from 0-3**
 0 indicates that the pattern has not had any research or testing done on it yet, however the pattern itself may already be based on research and testing done either by other projects that feed into this pattern, or by other services such as GDS.
