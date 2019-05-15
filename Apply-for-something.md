@@ -1,3 +1,6 @@
+# What it is
+When a user needs to apply to use a service. Applying enables the user to complete an application process. It might include an eligibility assessment.
+
 Level: 1
 
 Development status:<br/>
