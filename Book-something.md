@@ -1,3 +1,6 @@
+## # The Check pattern enables a person who needs to look up information and understand if it applies to them or helps them find something. The information might be about eligibility, status or location. 
+## # This pattern helps people make decisions early on before they engage with a service and keeps them up to date after they have used a service. 
+
 Level: 1
 
 Development status:<br/>
