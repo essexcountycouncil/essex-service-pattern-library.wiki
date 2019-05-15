@@ -1,4 +1,4 @@
-### Goals of the service pattern library
+## Goals of the service pattern library
 
 **To support service design**
 
@@ -19,7 +19,7 @@
 
 <br/>
 
-### Who the service pattern library is for
+## Who the service pattern library is for
 
 Internally to the council
 
@@ -33,7 +33,7 @@ Externally
 
 <br/>
 
-### The service patterns
+## The service patterns
 
 Each pattern within this library applies to transactional user facing services and includes: 
 
@@ -48,7 +48,7 @@ Each pattern within this library applies to transactional user facing services a
 
 <br/> 
 
-### The future of this pattern library
+## The future of this pattern library
 
 This is the first iteration of this Service Pattern Library, while it is hosted on a Github Wiki for now for development, in the future it could be developed into a standalone website or integrated into a single site with the Essex Design System.
 
