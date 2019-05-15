@@ -17,6 +17,8 @@
 - Bring consistency and transparency across services 
 - Help guide the work for essex.gov.uk 
 
+
+
 ### Who the service pattern library is for
 
 Internally to the council
@@ -28,6 +30,8 @@ Internally to the council
 Externally 
 
 - for the LA/Public and design sector 
+
+
 
 ### The service patterns
 
@@ -41,6 +45,8 @@ Each pattern within this library applies to transactional user facing services a
 - Considerations 
 - Case studies/examples 
 - Any related research 
+
+
 
 ### The future of this pattern library
 
