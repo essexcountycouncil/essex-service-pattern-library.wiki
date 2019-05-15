@@ -12,6 +12,8 @@ Research & testing rating:<br/>
 
 [See this page to find out more about how the pattern rating works](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Rating-service-patterns)
 
+<br/>
+
 ## When to use this pattern
 
 Use this pattern to help people:
