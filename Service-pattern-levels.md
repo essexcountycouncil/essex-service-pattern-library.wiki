@@ -6,11 +6,9 @@ We identified and defined three levels of service patterns:
 - Building Blocks - Level 2 
 - Building Blocks  - Level 3
 
-IMAGE
+<img src="images/patternlevel1.png" alt="How the pattern levels work" />
 
 ### Service Pattern (Level 1)
-
-### 
 
 This can be an end-to-end service (e.g. ‘Apply for a school place’) or a specific step of a service (e.g. ‘Booking a registrar for a wedding’). It is typically made up of Building Blocks (Levels 2 and 3) and will also have interdependencies with other Service Patterns.
 
@@ -25,8 +23,6 @@ The Service Patterns (Level 1) we identified are:
 - update something 
 
 ### Building Blocks (Level 2)
-
-### 
 
 These are what Service Patterns (Level 1) are made of. They are heavily task-based and are fundamental for Service Patterns to work, but by themselves they wouldn’t mean that  someone can complete an end to end service.
 
@@ -44,4 +40,4 @@ Using this example, we now know that you have to register for an account on an E
 
 ### Example
 
-IMAGE
+<img src="images/patternlevel2.png" alt="Apply for a school place example pattern levels" />
