@@ -9,7 +9,7 @@
 * [Senario 2](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-2)
 * [Senario 3](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/senario-3)
 
-[Register something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/register-something)
+[Register for something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/register-for-something)
 
 [Tell something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/tell-something)
 
