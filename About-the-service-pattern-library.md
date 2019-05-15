@@ -19,6 +19,7 @@
 
 
 
+
 ### Who the service pattern library is for
 
 Internally to the council
@@ -30,6 +31,7 @@ Internally to the council
 Externally 
 
 - for the LA/Public and design sector 
+
 
 
 
@@ -46,7 +48,7 @@ Each pattern within this library applies to transactional user facing services a
 - Case studies/examples 
 - Any related research 
 
-
+ 
 
 ### The future of this pattern library
 
