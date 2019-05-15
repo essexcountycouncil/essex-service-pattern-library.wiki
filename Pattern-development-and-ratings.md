@@ -7,9 +7,11 @@ There are two ratings to track the development of the pattern.
     - Amber indicates that the pattern is in development or has reached an initial completion but requires research 
     - Green indicates that the pattern has been developed, iterated and tested. It should be green when the research and testing has thoroughly proven the pattern, there should also be live services using this pattern. Green does not mean that the pattern is complete, as it will continue to iterate with further use.
 
+<div style="text-align: center;">
 <img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" /><br/>
 <img src="images/pattern_ratings/pattern_rating_2_amber.png" width="45" alt="Amber rating" /><br/>
 <img src="images/pattern_ratings/pattern_rating_3_green.png" width="45" alt="Green rating" /><br/>
+</div>
 
 content
 
