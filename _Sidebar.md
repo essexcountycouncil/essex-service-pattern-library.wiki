@@ -35,6 +35,6 @@
 
 **Other Pages:**
 - [About the service pattern library](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/About-the-service-pattern-library)
+- [How pattern ratings work](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Rating-service-patterns)
 - [Essex Design System](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/essex-design-system)
 - [How to use maps](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/how-to-use-maps)
-- [How pattern ratings work](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Rating-service-patterns)
