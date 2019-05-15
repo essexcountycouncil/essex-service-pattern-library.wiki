@@ -59,3 +59,8 @@ Use maps when location and visual spatial data is key for the user to be able to
 Research and resources used and referenced for this pattern development:
 
 [GOV.UK Check a service is suitable for me pattern](https://design-system.service.gov.uk/patterns/check-a-service-is-suitable/)
+
+
+## Discuss this pattern or report an issue
+
+[Use Github to discuss the check something pattern](https://github.com/wearefuturegov/essex-service-pattern-library/issues/1), report an issue or for providing links to where else it is used.
