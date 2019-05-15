@@ -1,4 +1,4 @@
-##### Why maps are important:
+**Why maps are important:**
 
 - Maps provide great contextual geolocation. They provide an easy and interactive platform for browsing locations in a familiar way for many users, they are more engaging than a list of information and can provide further context to the locations found in the list. However it is important that maps are not the only way users can access the information, which is why a list view should always be provided alongside for accessibility. Maps can be important as they can open up other options that users may not have seen otherwise: 
 - For example in the find a recycling centre example, a user may live in between two/three of the locations, but have only considered looking for the option in the nearest large town.  
