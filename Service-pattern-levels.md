@@ -38,6 +38,6 @@ We also identified two others that could be called Building Blocks (Level 3), �
 
 Using this example, we now know that you have to register for an account on an Education portal. So, in this case, the 'Apply for something' pattern is interdependent with another Level 1 Pattern, ‘Register for something’. After registering yourself, you will need to fill in an application form and you will then receive an acknowledgement email. That’s why, in this instance, the ‘Apply for something’ pattern is linked to ‘Fill in something’ and ‘Get a notification’ , Level 2 and 3 Patterns.
 
-### Example
+## Example
 
 <img src="images/patternlevel2.png" alt="Apply for a school place example pattern levels" width="500" />
