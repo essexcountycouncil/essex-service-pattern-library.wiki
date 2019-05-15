@@ -22,8 +22,8 @@ Learn more about the design of service patterns and this library:
 
 - [About the service pattern library](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/About-the-service-pattern-library)
 - [Service pattern levels](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/service-pattern-levels)
-- [The future of the library](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/About-the-service-pattern-library#header3)
-- Pattern development and ratings 
+- [The future of the library](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/About-the-service-pattern-library#The-future-of-this-pattern-library)
+- [Pattern development and ratings](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Pattern-development-and-ratings)
   
 
 ### Where this work started
