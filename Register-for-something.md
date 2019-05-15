@@ -1,3 +1,6 @@
+# What it is
+This pattern enables the user to access a service and complete a process. For example, residents may need to register by creating an account with personal and sensitive data that they can return to.
+
 Pattern level: 1
 
 Development status:<br/>
