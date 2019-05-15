@@ -11,7 +11,7 @@ Research & testing rating:<br/>
 
 [See this page to find out more about how the pattern rating works](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Rating-service-patterns)
 
-# Interdependent with these patterns:
+# Interdependent with these patterns
 [Register for something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Register-for-something)
 
 [Request something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Request-something)
