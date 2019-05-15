@@ -54,4 +54,4 @@ This is the first iteration of this Service Pattern Library, while it is hosted 
 
 **How the pattern library could look:**
 
-<img src="images/pattern library - check.png" alt="Possible future design of the pattern library" />
+[<img src="images/pattern library - check.png" alt="Possible future design of the pattern library" />](images/pattern library - check.png)
