@@ -52,6 +52,7 @@ Use forms if there is complex eligibility criteria involved. Forms will help wit
 (Currently using Google maps vs other unique map platforms)
 Use maps when location and visual spatial data is key for the user to be able to check or find something with a location. 
 
+<br/>
 
 ## Related patterns and interdependencies
 [Tell something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/tell-something)
