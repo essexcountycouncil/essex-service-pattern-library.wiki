@@ -77,12 +77,8 @@ This is specific about only showing flood risk by level of risk. It also provide
 
 <br/>
 
-### Research and resources
-
 
 ## Scenario: Check the status or progress of something
-
-For any service that requires the user to wait for something, a real-time status and progress check is necessary to be updated about what is happening while they wait for a service to be completed. This can be submitting an application for something to making a report. Providing the status and progress of a transaction will keep people updated and reduce inquiries to check progress.
 
 Development status:<br/>
 <img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" />
@@ -90,7 +86,9 @@ Development status:<br/>
 Research & testing rating:<br/>
 <img src="images/pattern_ratings/research_rating_0.png" height="45" alt="No research" />
 
-IMAGE OF FLOW
+For any service that requires the user to wait for something, a real-time status and progress check is necessary to be updated about what is happening while they wait for a service to be completed. This can be submitting an application for something to making a report. Providing the status and progress of a transaction will keep people updated and reduce inquiries to check progress.
+
+<a href="images/check-status.png" title="View larger image" target="_blank"><img src="images/check-status.png" alt="Check status flow" /></a>
 
 ### When to use it:  
 
