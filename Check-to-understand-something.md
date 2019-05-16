@@ -41,7 +41,9 @@ This is specific about only showing flood risk by level of risk. It also provide
 <br/>
 
 **Providing information and advice to help people deal with the risk.**
+
 <br/>
+
 <a href="images/flood2.png" title="View larger image" target="_blank"><img src="images/flood2.png" /></a>
 
 <br/>
