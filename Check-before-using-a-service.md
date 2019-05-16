@@ -89,3 +89,18 @@ If it is simple to provide information and guidance content on the website and u
 
 - Start with a key question (typically a location or postcode) for users to answer that will help determine which result they will be directed to 
 - Show a result page that provides information about the service related to their location or context
+
+
+
+#### Services where this applies
+
+[Check how, where and what to recycle ](http://www.loveessex.org/)
+
+  
+
+#### Research and resources  
+
+GOV.UK design system
+
+- [Question pages ](https://design-system.service.gov.uk/patterns/question-pages/) 
+- [Check a service is suitable ](https://design-system.service.gov.uk/patterns/check-a-service-is-suitable/)
