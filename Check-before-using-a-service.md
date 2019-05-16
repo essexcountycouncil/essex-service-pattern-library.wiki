@@ -4,6 +4,12 @@ This helps save people time so they don’t end up applying or trying to use a s
 
 ## Scenario: check eligibility before applying
 
+Development status:<br/>
+<img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" />
+
+Research & testing rating:<br/>
+<img src="images/pattern_ratings/research_rating_1.png" height="45" alt="Some research by GDS" />
+
 As outlined in the GOV.UK design system, help users [check a service is suitable](https://design-system.service.gov.uk/patterns/check-a-service-is-suitable/) by asking them questions to find out if they should and can use a service. 
 
 The guidance here is from [GOV.UK check a service is suitable](https://design-system.service.gov.uk/patterns/check-a-service-is-suitable/).
@@ -71,6 +77,12 @@ If a user is not eligible to use your service, explain why and, if possible, tel
 <br/>
 
 ## Scenario: check how a service works 
+
+Development status:<br/>
+<img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" />
+
+Research & testing rating:<br/>
+<img src="images/pattern_ratings/research_rating_0.png" height="45" alt="No research" />
 
 When services work differently across locations and users need to know how it works in their area.. For example, there might be different ways to recycle bottles across Essex and therefore different advice and guidance provided. 
 
