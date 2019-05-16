@@ -21,11 +21,13 @@ If there is a small amount of locations and services which can be listed simply 
 ### How to use it
 You should help users find what they need depending on how they want to search.
 
-#### When using this pattern in this scenario you need to:
+**When using this pattern in this scenario you need to:**
 * Determine if there is any information that can be used to refine the results list down, or if it is just for the user to browse. 
 * Based on the type of results and ways to search and browse, consider one of the example flows below, ‘Check what is nearest by browsing’, ‘Check what is best based on information and location.’
 * Provide a results page that is most relevant, for example, a pre-filtered map with multiple results or a single result page if there is only one result.
 * If possible always provide an option for users to choose to view all possible results.
+
+<br/>
 
 **Flow: Check what is nearest by browsing**
 
