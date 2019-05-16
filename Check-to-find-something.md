@@ -29,19 +29,19 @@ You should help users find what they need depending on how they want to search.
 * Provide a results page that is most relevant, for example, a pre-filtered map with multiple results or a single result page if there is only one result.
 * If possible always provide an option for users to choose to view all possible results.
 
-#### Flow: Check what is nearest by browsing
+**Flow: Check what is nearest by browsing**
 
-IMAGE HERE
+<a href="images/find-nearest.png" title="View larger image" target="_blank"><img src="images/find-nearest.png" alt="Check what is nearest by browsing flow" /></a>
 
 This should be used when a user is expected to browse and find what is best for them. This will usually include some form of context, a list that is viewable on a map, possibly with single pages for each result in the list. 
 An example of this in use can be seen in our find a recycling centre example (link to this).
 
 
-#### Flow: Check what is best based on information and location
+**Flow: Check what is best based on information and location**
 
 Used when some form of prefiltering or question is helpful to direct the user to the most relevant results. For example this could be as simple as a single input for their postcode. You should only use fields that are relevant and will be used for the filtering of the results.
 
-IMAGE
+<a href="images/check-best.png" title="View larger image" target="_blank"><img src="images/check-best.png" alt="Check what is best based on information and location flow" /></a>
 
 <br/>
 
@@ -71,13 +71,13 @@ Using the principles of the Check ‘to find something’ scenario and the Essex
 
 The data is shown contextually in the list view with some of the most important data surfaced in the list, such as the address and opening times (which have been specified based on the current time of year). There is the option to view this list on a map, and there are filters that are contextual to the data set in the list, such as the vehicle and site restrictions and what can be recycled at each location.
 
-List view
+**Find recycling centre list view:**
 
-IMAGE HERE
+<a href="images/recycling-list.png" title="View larger image" target="_blank"><img src="images/recycling-list.png" alt="Find recycling centre list view UI design" /></a>
 
-Map view
+**Find recycling centre map view:**
 
-IMAGE HERE
+<a href="images/recycling-map.png" title="View larger image" target="_blank"><img src="images/recycling-map.png" alt="Find recycling centre map view UI design" /></a>
 
 ### Considerations
 
