@@ -1,6 +1,8 @@
 # What it is 
 It enables a user to tell something to the council, such as making a referral or reporting something.
 
+**This pattern is still to be developed**
+
 Pattern level: 1
 
 Development status:<br/>
