@@ -30,7 +30,7 @@ Use the pattern in this scenario when::
 ### Examples
 This is specific about only showing flood risk by level of risk. It also provides a clear legend to explain what is being shown in the map.
 <br/>
-<a href="images/flood1.png" title="View larger image" target="_blank"><img src="images/flood1.png" /></a>
+<a href="images/flood1-2.png" title="View larger image" target="_blank"><img src="images/flood1-2.png" /></a>
 
 <br/>
 
