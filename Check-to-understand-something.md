@@ -115,7 +115,7 @@ When the transaction and service is immediate and there is no need for the user 
 
 Users can track a passport application and understand what has happened, what the most recent update is and what to expect next.
 
-IMAGE OF PASSPORT TRACKER PAGE
+<a href="images/passport.png" title="View larger image" target="_blank"><img src="images/passport.png" /></a>
 
 <br/>
 
