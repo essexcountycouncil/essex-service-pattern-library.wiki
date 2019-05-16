@@ -4,12 +4,14 @@ There are two ratings to track the development of the pattern:
 
 **A “RAG” rating (red, amber, green) for development of pattern itself**
 
-Red indicates that the pattern has not started development yet 
-<p align="center"><img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" /></p>
-Amber indicates that the pattern is in development or has reached an initial completion but requires research 
-<p align="center"><img src="images/pattern_ratings/pattern_rating_2_amber.png" width="45" alt="Amber rating" /></p>
-Green indicates that the pattern has been developed, iterated and tested. It should be green when the research and testing has thoroughly proven the pattern, there should also be live services using this pattern. Green does not mean that the pattern is complete, as it will continue to iterate with further use.
-<p align="center"><img src="images/pattern_ratings/pattern_rating_3_green.png" width="45" alt="Green rating" /></p>
+
+| Rating  | Description |
+|---|---|
+| <p align="center"><img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" /></p>  | Red indicates that the pattern has not started development yet  |
+| <p align="center"><img src="images/pattern_ratings/pattern_rating_2_amber.png" width="45" alt="Amber rating" /></p>  | Amber indicates that the pattern is in development or has reached an initial completion but requires research |
+| <p align="center"><img src="images/pattern_ratings/pattern_rating_3_green.png" width="45" alt="Green rating" /></p> | Green indicates that the pattern has been developed, iterated and tested. It should be green when the research and testing has thoroughly proven the pattern, there should also be live services using this pattern. Green does not mean that the pattern is complete, as it will continue to iterate with further use.  |
+
+
 
 <br/>
 <br/>
@@ -17,8 +19,14 @@ Green indicates that the pattern has been developed, iterated and tested. It sho
 
 **A status of the evidence and research for the pattern. The status of the pattern for the testing and research is given a rating from 0-3**
 
-0 indicates that the pattern has not had any research or testing done on it yet, however the pattern itself may already be based on research and testing done either by other projects that feed into this pattern, or by other services such as GDS.
-<p align="center"><img src="images/pattern_ratings/research_rating_0.png" height="45" alt="No research" /></p>
+| Rating  | Description  |
+|---|---|
+| 0 <p align="center"><img src="images/pattern_ratings/research_rating_0.png" height="45" alt="No research" /></p>  | indicates that the pattern has not had any research or testing done on it yet, however the pattern itself may already be based on research and testing done either by other projects that feed into this pattern, or by other services such as GDS.  |
+|   |   |
+|   |   |
+|   |   |
+
+
 1 indicates that the pattern has an initial level of testing and research, the pattern should have been used on prototypes and these prototypes would have been tested with the target audience
 <p align="center"><img src="images/pattern_ratings/research_rating_1.png" height="45" alt="Little research" /></p>
 2 indicates that the pattern has been developed further and iterated based on the research done in earlier stages of prototypes. The service may be in Alpha or Beta and be tested in live situations.
