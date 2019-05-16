@@ -58,3 +58,73 @@ IMAGE HERE
 <br/>
 
 ## Research and resources
+
+
+# Scenario: Check the status or progress of something
+
+For any service that requires the user to wait for something, a real-time status and progress check is necessary to be updated about what is happening while they wait for a service to be completed. This can be submitting an application for something to making a report. Providing the status and progress of a transaction will keep people updated and reduce inquiries to check progress.
+
+Development phase: Amber
+Research/evidence: 0
+
+IMAGE OF FLOW
+
+## When to use it:  
+
+When a user needs to wait for something to happen after they have started or completed part of a transaction with a service. 
+
+  
+This might happen:
+
+- When there is a status of progress for a transaction that has been completed. For example, after reporting a pothole, the user might come back to look for the status of their report on what has been done. 
+- If the user needs to know where they are in the process of a transaction. For example, where they are in the process of applying for something. Status of applications might involve, “submitted”, “received”, “processing”, “deciding” etc. 
+  
+
+## When not to use it 
+
+When the transaction and service is immediate and there is no need for the user to wait for further action or updates. 
+
+  
+## How to use it: 
+
+- Make sure you let the user know there is a status and progress checker available after they complete a transaction. 
+- Tell the user what they need to provide and where they can find it, typically an identifier (e.g. application reference code).  
+- Provide a way for users to sign-up to receive updates instead of having to constantly check on their own.  
+- On the status page, make sure the most recent update is at the top. 
+- Provide next steps and additional information if there are any. 
+- Make sure it is easily scannable so users can do a quick check at a glance.  
+
+<br/>
+
+## Examples:
+
+Users can track a passport application and understand what has happened, what the most recent update is and what to expect next.
+
+IMAGE OF PASSPORT TRACKER PAGE
+
+<br/>
+
+## Considerations:
+
+- This pattern can’t be done without support from the service. The service needs to be able to set status points and have a way to trigger when something is updated. 
+- For services and transactions that take a long period of time, real-time status might not be as helpful since the status may not change often. Regular standard updates might be the most useful to give users the sense that things are still happening and are in progress. 
+- You will need to decide on the level of detail that is needed for the status. This might be based on what users are expecting, how many types of status something goes through to how long of a wait it might be. More status updates might users feel like there is a lot of progress. 
+- Providing a way for users to sign up for the status updates is a good way to push information to them, and might reduce the number of times someone has to visit a page to get an update.  
+- Provide current and previous updates so users can reference past updates if there are any issues. 
+- Status updates and tracking information should be accurate and consistent across all channels. An online status update/tracker should be just as trustworthy as calling the service.  
+  
+<br/>
+
+## Services where this applies
+
+- Check a highways query or a report that was made 
+- [Track your Blue Badge application progress](https://forms.essex.gov.uk/default.aspx/RenderForm/?F.Name=hTGF172tRi5&HideAll=1) 
+- [Check application status/result for school place application](https://emsonline.essexcc.gov.uk/CitizenPortal_LIVE/Account/Login?ReturnUrl=/CitizenPortal_LIVE/) 
+- Check position on a waiting list for a school place application 
+
+<br/>
+
+## Research and resources
+Guidance on how to design status and progress updates: https://www.nngroup.com/articles/status-tracker-progress-update/
+
+
