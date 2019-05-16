@@ -1,7 +1,7 @@
 When the user needs to understand a situation, context or to understand what the status and progress is for something that is happening.
 
 
-# Scenario: check the risk or potential of something
+## Scenario: check the risk or potential of something
 
 Development status:<br/>
 <img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" />
@@ -13,7 +13,7 @@ Research & testing rating:<br/>
 When a user needs to understand the risks or potential of something that is related to a service or situation. It is about accessing information and data to help users answer a question they might have or providing more context for something. It usually does not involve anything related to using a specific service. For example, ‘check your risk of flooding’, is not about a service, it’s about risk related to a location and helping users answer the question “Is where I live at risk of flooding?” A potential example might be answering the question “Does Essex have any gaps in childcare provision?”
 
 
-## When to use it
+### When to use it
 
 Use the pattern in this scenario when::
 
@@ -22,51 +22,56 @@ Use the pattern in this scenario when::
 
 <br/>
 
-## When not to use it
+### When not to use it
 
 <br/>
 
-## How to use it
+### How to use it
 - Determine what the key queries a user might have. 
 - Identify the types of users of the information. 
 - Design a way to best communicate the information based on what people’s queries are (eg. map, page of content) 
 - Make sure key information is clearly highlighted or prioritised. 
 - Include any advice, next steps and things users can do depending on their situation. For example, high risk of flooding might signpost users to advice on what to do. 
 
-## Examples
+### Examples
 This is specific about only showing flood risk by level of risk. It also provides a clear legend to explain what is being shown in the map.
 
 <a href="images/flood1.png" title="View larger image" target="_blank"><img src="images/flood1.png" /></a>
 
-Providing information and advice to help people deal with the risk.
+<br/>
+
+**Providing information and advice to help people deal with the risk.**
 <a href="images/flood2.png" title="View larger image" target="_blank"><img src="images/flood2.png" /></a>
 
+<br/>
 
-This is a view of flood information and risk aimed for planners.
+**This is a view of flood information and risk aimed for planners.**
 <a href="images/flood3.png" title="View larger image" target="_blank"><img src="images/flood3.png" /></a>
 
+<br/>
 
-Another example of flood risk but aimed for residents
+**Another example of flood risk but aimed for residents**
 <a href="images/flood4.png" title="View larger image" target="_blank"><img src="images/flood4.png" /></a>
 
+<br/>
 
-## Considerations
+### Considerations
 - Don’t try to accommodate for multiple users with different needs within one tool or view. This will over complicate the experience. For example, Essex County Council have a ‘check if you are at risk of flooding’ , that  provides different layers of data that might not be applicable or understandable by everyone. This might be better suited to be split into two separate maps or pages, one for the resident and one for professionals (e.g. planners).  
 - The scenario for checking for risk will need attention to the language used and the information and advice provided. We want to be careful not to panic or increase anxiety in users if the level of risk might impact them in some way. In these cases, make sure the language is written in an appropriate tone and advice and signposting is provided.  
 - Display information in a clear way that communicates the key information that the user is looking for. 
 - Display the date of when the data was last updated so that people know if it’s up to date for their needs. 
 - Explanations, legends and guide might be useful to help users understand the data and information being accessed
 
-## Services where this applies:
+### Services where this applies:
 * Check your risk of flooding
 * Check childcare sufficiency
 
 <br/>
 
-## Research and resources
+### Research and resources
 
 
-# Scenario: Check the status or progress of something
+## Scenario: Check the status or progress of something
 
 For any service that requires the user to wait for something, a real-time status and progress check is necessary to be updated about what is happening while they wait for a service to be completed. This can be submitting an application for something to making a report. Providing the status and progress of a transaction will keep people updated and reduce inquiries to check progress.
 
@@ -78,7 +83,7 @@ Research & testing rating:<br/>
 
 IMAGE OF FLOW
 
-## When to use it:  
+### When to use it:  
 
 When a user needs to wait for something to happen after they have started or completed part of a transaction with a service. 
 
@@ -89,12 +94,12 @@ This might happen:
 - If the user needs to know where they are in the process of a transaction. For example, where they are in the process of applying for something. Status of applications might involve, “submitted”, “received”, “processing”, “deciding” etc. 
   
 
-## When not to use it 
+### When not to use it 
 
 When the transaction and service is immediate and there is no need for the user to wait for further action or updates. 
 
   
-## How to use it: 
+### How to use it: 
 
 - Make sure you let the user know there is a status and progress checker available after they complete a transaction. 
 - Tell the user what they need to provide and where they can find it, typically an identifier (e.g. application reference code).  
@@ -105,7 +110,7 @@ When the transaction and service is immediate and there is no need for the user 
 
 <br/>
 
-## Examples:
+### Examples:
 
 Users can track a passport application and understand what has happened, what the most recent update is and what to expect next.
 
@@ -113,7 +118,7 @@ IMAGE OF PASSPORT TRACKER PAGE
 
 <br/>
 
-## Considerations:
+### Considerations:
 
 - This pattern can’t be done without support from the service. The service needs to be able to set status points and have a way to trigger when something is updated. 
 - For services and transactions that take a long period of time, real-time status might not be as helpful since the status may not change often. Regular standard updates might be the most useful to give users the sense that things are still happening and are in progress. 
@@ -122,18 +127,16 @@ IMAGE OF PASSPORT TRACKER PAGE
 - Provide current and previous updates so users can reference past updates if there are any issues. 
 - Status updates and tracking information should be accurate and consistent across all channels. An online status update/tracker should be just as trustworthy as calling the service.  
   
-<br/>
 
-## Services where this applies
+### Services where this applies
 
 - Check a highways query or a report that was made 
 - [Track your Blue Badge application progress](https://forms.essex.gov.uk/default.aspx/RenderForm/?F.Name=hTGF172tRi5&HideAll=1) 
 - [Check application status/result for school place application](https://emsonline.essexcc.gov.uk/CitizenPortal_LIVE/Account/Login?ReturnUrl=/CitizenPortal_LIVE/) 
 - Check position on a waiting list for a school place application 
 
-<br/>
 
-## Research and resources
+### Research and resources
 Guidance on [how to design status trackers and progress updates](https://www.nngroup.com/articles/status-tracker-progress-update/)
 
 
