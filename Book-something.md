@@ -2,6 +2,9 @@
 The act of booking things such as a room, an item, a person’s time. 
 In the majority of the cases, by booking, a specific date and time is usually selected.
 
+**The development of this pattern has not started yet**
+
+<br/>
 
 Pattern level: 1
 
