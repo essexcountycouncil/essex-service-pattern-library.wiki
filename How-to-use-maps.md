@@ -13,6 +13,8 @@
 
 - Maps should only be used when geographical location is an important factor for the user to make a choice. They should only be used in combination to a list of results.
 
+**[See an example of this in use here](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Check-to-find-something#examples)**
+
 ## Guidance for listing results
 
 **List requirements:**
