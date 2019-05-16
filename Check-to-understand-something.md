@@ -3,8 +3,11 @@ When the user needs to understand a situation, context or to understand what the
 
 # Scenario: check the risk or potential of something
 
-Development phase: Amber
-Research/evidence: 0
+Development status:<br/>
+<img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" />
+
+Research & testing rating:<br/>
+<img src="images/pattern_ratings/research_rating_0.png" height="45" alt="No research" />
 
 
 When a user needs to understand the risks or potential of something that is related to a service or situation. It is about accessing information and data to help users answer a question they might have or providing more context for something. It usually does not involve anything related to using a specific service. For example, ‘check your risk of flooding’, is not about a service, it’s about risk related to a location and helping users answer the question “Is where I live at risk of flooding?” A potential example might be answering the question “Does Essex have any gaps in childcare provision?”
@@ -64,8 +67,11 @@ IMAGE HERE
 
 For any service that requires the user to wait for something, a real-time status and progress check is necessary to be updated about what is happening while they wait for a service to be completed. This can be submitting an application for something to making a report. Providing the status and progress of a transaction will keep people updated and reduce inquiries to check progress.
 
-Development phase: Amber
-Research/evidence: 0
+Development status:<br/>
+<img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" />
+
+Research & testing rating:<br/>
+<img src="images/pattern_ratings/research_rating_0.png" height="45" alt="No research" />
 
 IMAGE OF FLOW
 
