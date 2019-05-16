@@ -33,11 +33,12 @@ You should help users find what they need depending on how they want to search.
 
 **Flow: Check what is nearest by browsing**
 
-<a href="images/find-nearest.png" title="View larger image" target="_blank"><img src="images/find-nearest.png" alt="Check what is nearest by browsing flow" /></a>
-
 This should be used when a user is expected to browse and find what is best for them. This will usually include some form of context, a list that is viewable on a map, possibly with single pages for each result in the list. 
 An example of this in use can be seen in our find a recycling centre example (link to this).
 
+<a href="images/find-nearest.png" title="View larger image" target="_blank"><img src="images/find-nearest.png" alt="Check what is nearest by browsing flow" /></a>
+
+<br/>
 
 **Flow: Check what is best based on information and location**
 
