@@ -13,12 +13,10 @@ Research and testing: 0
 ### When to use it
 If there are multiple locations and types of services, to help users find where they can access services and what services are available for them. 
 
-<br/>
 
 ### When not to use it
 If there is a small amount of locations and services which can be listed simply on a webpage, and do not require additional filtering, details or browsing by the user.
 
-<br/>
 
 ### How to use it
 You should help users find what they need depending on how they want to search.
