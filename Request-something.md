@@ -2,6 +2,10 @@
 This pattern is about a user asking the council for something, such as a birth certificate copy. 
 In most cases, it will not involve an eligibility check, as the resident is entitled to what s/he wants by default.
 
+**The development of this pattern has not started yet**
+
+<br/>
+
 Pattern level: 1
 
 Development status:<br/>
