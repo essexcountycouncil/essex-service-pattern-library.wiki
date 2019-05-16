@@ -9,12 +9,10 @@ As outlined in the GOV.UK design system, help users [check a service is suitable
 The guidance here is from [GOV.UK check a service is suitable](https://design-system.service.gov.uk/patterns/check-a-service-is-suitable/).
 
 **Check eligibility, before you apply:**
-<img src="images/check-eligibility.png" alt="Check eligibility, before you apply user flow" />
+<a href="images/check-eligibility.png" title="View larger image"><img src="images/check-eligibility.png" alt="Check eligibility, before you apply user flow" /></a>
 
 **Check before you use a service:**
-<img src="images/check-before-using-service.png" alt="Check before you use a service flow" />
-
-<br/>
+<a href="images/check-before-using-service.png" title="View larger image"><img src="images/check-before-using-service.png" alt="Check before you use a service flow" /></a>
 
 #### When to use it: 
 
