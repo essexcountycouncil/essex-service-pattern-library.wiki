@@ -20,7 +20,6 @@ The guidance here is from [GOV.UK check a service is suitable](https://design-sy
 
 If you have complicated eligibility requirements you should follow this pattern. This will save users from having to read through large amounts of documentation outside of your service to work out if they can use it.
 
-<br/>
 
 #### Use this pattern to help users work out:
 
@@ -29,13 +28,11 @@ If you have complicated eligibility requirements you should follow this pattern.
 - how much money they will get 
 - how long it will take to get something 
 
-<br/>
 
 #### When not to use it
 
 For the scenarios that involve needing to check before using a service, if the information can be easily and clearly displayed on a page for the service then that is recommended, for example a [start page](https://design-system.service.gov.uk/patterns/start-pages/), as outlined by GOV.UK design system guidance.
 
-<br/>
 
 #### How to use it: 
 
@@ -47,7 +44,6 @@ When using this pattern you need to:
 
 If there are general rules about whether a service can or cannot be used such as an age limit or fixed deadline, include these on the website (starting page of transaction).
 
-<br/>
 
 #### Presenting results
 
@@ -61,13 +57,11 @@ Your results page should show the user if they’re eligible to use it. Where ap
 
 If a user is not eligible to use your service, explain why and, if possible, tell them what they should do instead.
 
-<br/>
 
 #### Considerations:
 
 - If your eligibility requirements are not complex but have different scenarios or users are still unclear, consider using this pattern. 
 
-<br/>
 
 #### Services where this applies:
 
@@ -80,19 +74,16 @@ If a user is not eligible to use your service, explain why and, if possible, tel
 
 When services work differently across locations and users need to know how it works in their area.. For example, there might be different ways to recycle bottles across Essex and therefore different advice and guidance provided. 
 
-<br/>
 
 #### When to use it
 
 If there are multiple types of ways a service might work based on location and needs, and if users need help being directed to what applies to them. If a web page of content exists but it’s not easy for users to scroll through and find the applicable service information for their location.
 
-<br/>
 
 #### When not to use it
 
 If it is simple to provide information and guidance content on the website and users can easily find it, then that is recommended as the first approach.
 
-<br/>
 
 #### How to use it
 
