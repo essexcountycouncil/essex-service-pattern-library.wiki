@@ -35,22 +35,25 @@ Use the pattern in this scenario when::
 
 ### Examples
 This is specific about only showing flood risk by level of risk. It also provides a clear legend to explain what is being shown in the map.
-
+<br/>
 <a href="images/flood1.png" title="View larger image" target="_blank"><img src="images/flood1.png" /></a>
 
 <br/>
 
 **Providing information and advice to help people deal with the risk.**
+<br/>
 <a href="images/flood2.png" title="View larger image" target="_blank"><img src="images/flood2.png" /></a>
 
 <br/>
 
 **This is a view of flood information and risk aimed for planners.**
+<br/>
 <a href="images/flood3.png" title="View larger image" target="_blank"><img src="images/flood3.png" /></a>
 
 <br/>
 
 **Another example of flood risk but aimed for residents**
+<br/>
 <a href="images/flood4.png" title="View larger image" target="_blank"><img src="images/flood4.png" /></a>
 
 <br/>
