@@ -4,7 +4,7 @@ You can now use this file to create flows for Essex related projects.
 
 Download the [Essex Flow Diagram Sketch file](https://github.com/wearefuturegov/essex-service-pattern-library/blob/master/essex_flow_diagrams.sketch?raw=true)
 
-Adapted from the [GOV.Flow Sketch file](https://github.com/charlesrt/gov-flow)
+Adapted from [GOV.Flow](https://github.com/charlesrt/gov-flow)
 
 **What are flows?**
 
