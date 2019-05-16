@@ -36,16 +36,19 @@ Use the pattern in this scenario when::
 ## Examples
 This is specific about only showing flood risk by level of risk. It also provides a clear legend to explain what is being shown in the map.
 
-IMAGE HERE
+<a href="images/flood1.png" title="View larger image" target="_blank"><img src="images/flood1.png" /></a>
 
 Providing information and advice to help people deal with the risk.
-IMAGE HERE
+<a href="images/flood2.png" title="View larger image" target="_blank"><img src="images/flood2.png" /></a>
+
 
 This is a view of flood information and risk aimed for planners.
-IMAGE HERE
+<a href="images/flood3.png" title="View larger image" target="_blank"><img src="images/flood3.png" /></a>
+
 
 Another example of flood risk but aimed for residents
-IMAGE HERE
+<a href="images/flood4.png" title="View larger image" target="_blank"><img src="images/flood4.png" /></a>
+
 
 ## Considerations
 - Don’t try to accommodate for multiple users with different needs within one tool or view. This will over complicate the experience. For example, Essex County Council have a ‘check if you are at risk of flooding’ , that  provides different layers of data that might not be applicable or understandable by everyone. This might be better suited to be split into two separate maps or pages, one for the resident and one for professionals (e.g. planners).  
