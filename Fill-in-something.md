@@ -1,6 +1,10 @@
 # What it is
 Filling in a set of information into a form, to share and submit them to the council.
 
+**The development of this pattern has not started yet**
+
+<br/>
+
 Pattern level: 2
 
 Development status:<br/>
