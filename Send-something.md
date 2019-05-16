@@ -1,6 +1,10 @@
 # What it is
 It enables the transaction of documents, such as submitting evidences, or other physical items between residents and the council.
 
+**The development of this pattern has not started yet**
+
+<br/>
+
 Pattern level: 2
 
 Development status:<br/>
