@@ -20,12 +20,6 @@ Use the pattern in this scenario when::
 - Users have a question about a situation that can be answered by a set of data 
 - There is data available that might be useful for users to use, and typically this data has an element of time to it. It provides the  status and overview of a situation. 
 
-<br/>
-
-### When not to use it
-
-<br/>
-
 ### How to use it
 - Determine what the key queries a user might have. 
 - Identify the types of users of the information. 
@@ -36,7 +30,7 @@ Use the pattern in this scenario when::
 ### Examples
 This is specific about only showing flood risk by level of risk. It also provides a clear legend to explain what is being shown in the map.
 <br/>
-<a href="images/flood1.png" title="View larger image" target="_blank"><img src="images/flood1.png" /></a>
+<a href="images/flood1-2.png" title="View larger image" target="_blank"><img src="images/flood1-2.png" /></a>
 
 <br/>
 
