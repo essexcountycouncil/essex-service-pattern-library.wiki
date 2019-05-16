@@ -59,9 +59,9 @@ When the search yields more than one option and the results have no relation to 
 **Location based results:**
 When the location is a key aspect of the results list, the list should be provided on a map alongside the option to view it as a list.
 
-<br/>
-
 Review design [guidance for using maps and lists.](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/how-to-use-maps). 
+
+<br/>
 
 ### Examples
 **Map example sketch**
