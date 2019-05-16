@@ -1,4 +1,4 @@
-# This is a pattern library for common service patterns across council services.
+## This is a pattern library for common service patterns across council services.
 
 Services across a council share similar types of transactions, usage of tech platforms and common interactions, yet many are designed and implemented differently and offer inconsistent experiences. 
 
