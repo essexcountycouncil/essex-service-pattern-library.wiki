@@ -1,6 +1,10 @@
 # What it is
 It enables a monetary transaction between a person and the council.
 
+**The development of this pattern has not started yet**
+
+<br/>
+
 Pattern level: 2
 
 Development status:<br/>
