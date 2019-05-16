@@ -76,7 +76,7 @@ If a user is not eligible to use your service, explain why and, if possible, tel
 
 <br/>
 
-## Scenario: check how a service works 
+## Scenario: check how a service works in a specific context
 
 Development status:<br/>
 <img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" />
