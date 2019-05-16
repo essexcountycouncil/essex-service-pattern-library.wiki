@@ -9,10 +9,10 @@ As outlined in the GOV.UK design system, help users [check a service is suitable
 The guidance here is from [GOV.UK check a service is suitable](https://design-system.service.gov.uk/patterns/check-a-service-is-suitable/).
 
 **Check eligibility, before you apply:**
-<a href="images/check-eligibility.png" title="View larger image"><img src="images/check-eligibility.png" alt="Check eligibility, before you apply user flow" /></a>
+<a href="images/check-eligibility.png" title="View larger image" target="_blank"><img src="images/check-eligibility.png" alt="Check eligibility, before you apply user flow" /></a>
 
 **Check before you use a service:**
-<a href="images/check-before-using-service.png" title="View larger image"><img src="images/check-before-using-service.png" alt="Check before you use a service flow" /></a>
+<a href="images/check-before-using-service.png" title="View larger image" target="_blank"><img src="images/check-before-using-service.png" alt="Check before you use a service flow" /></a>
 
 #### When to use it: 
 
@@ -73,3 +73,28 @@ If a user is not eligible to use your service, explain why and, if possible, tel
 
 - Check if I am eligible for a blue badge 
 - Check if I have to pay for care
+
+<br/>
+
+## Scenario: check how a service works 
+
+When services work differently across locations and users need to know how it works in their area.. For example, there might be different ways to recycle bottles across Essex and therefore different advice and guidance provided. 
+
+<br/>
+
+#### When to use it
+
+If there are multiple types of ways a service might work based on location and needs, and if users need help being directed to what applies to them. If a web page of content exists but it’s not easy for users to scroll through and find the applicable service information for their location.
+
+<br/>
+
+#### When not to use it
+
+If it is simple to provide information and guidance content on the website and users can easily find it, then that is recommended as the first approach.
+
+<br/>
+
+#### How to use it
+
+- Start with a key question (typically a location or postcode) for users to answer that will help determine which result they will be directed to 
+- Show a result page that provides information about the service related to their location or context
