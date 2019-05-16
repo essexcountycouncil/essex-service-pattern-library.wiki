@@ -42,3 +42,4 @@
 **Other Pages:**
 - [Essex Design System](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/essex-design-system)
 - [How to use maps](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/how-to-use-maps)
+- [Essex Flow Diagrams](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/Essex-Flow-Diagrams)
