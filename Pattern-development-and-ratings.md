@@ -21,7 +21,7 @@ There are two ratings to track the development of the pattern:
 
 | Rating  | Description  |
 |---|---|
-| 0 <p align="center"><img src="images/pattern_ratings/research_rating_0.png" height="45" alt="No research" /></p>  | indicates that the pattern has not had any research or testing done on it yet, however the pattern itself may already be based on research and testing done either by other projects that feed into this pattern, or by other services such as GDS.  |
+| <p align="center"><img src="images/pattern_ratings/research_rating_0.png" height="45" width="100%" alt="No research" /></p>  | 0 indicates that the pattern has not had any research or testing done on it yet, however the pattern itself may already be based on research and testing done either by other projects that feed into this pattern, or by other services such as GDS.  |
 |   |   |
 |   |   |
 |   |   |
