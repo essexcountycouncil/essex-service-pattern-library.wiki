@@ -1,6 +1,10 @@
 # What it is
 It enables a person to update the council about changed circumstances, from address to status.
 
+**The development of this pattern has not started yet**
+
+<br/>
+
 Pattern level: 1
 
 Development status:<br/>
