@@ -6,9 +6,11 @@ There are different types of ‘find something’ scenarios, and it depends on w
 ## Scenario: check what is nearest and relevant
 When a user needs to find a service, people, or asset based on location and/or criteria and preferences.
 
-Development status: Amber
+Development status:<br/>
+<img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" />
 
-Research and testing: 0
+Research & testing rating:<br/>
+<img src="images/pattern_ratings/research_rating_0.png" height="45" alt="No research" />
 
 ### When to use it
 If there are multiple locations and types of services, to help users find where they can access services and what services are available for them. 
