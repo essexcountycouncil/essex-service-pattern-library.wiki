@@ -125,6 +125,6 @@ IMAGE OF PASSPORT TRACKER PAGE
 <br/>
 
 ## Research and resources
-Guidance on how to design status and progress updates: https://www.nngroup.com/articles/status-tracker-progress-update/
+Guidance on [how to design status trackers and progress updates](https://www.nngroup.com/articles/status-tracker-progress-update/)
 
 
