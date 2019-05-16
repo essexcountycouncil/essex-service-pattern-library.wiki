@@ -3,8 +3,11 @@ When the user needs to understand a situation, context or to understand what the
 
 # Scenario: check the risk or potential of something
 
-Development phase: Amber
-Research/evidence: 0
+Development status:<br/>
+<img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" />
+
+Research & testing rating:<br/>
+<img src="images/pattern_ratings/research_rating_0.png" height="45" alt="No research" />
 
 
 When a user needs to understand the risks or potential of something that is related to a service or situation. It is about accessing information and data to help users answer a question they might have or providing more context for something. It usually does not involve anything related to using a specific service. For example, ‘check your risk of flooding’, is not about a service, it’s about risk related to a location and helping users answer the question “Is where I live at risk of flooding?” A potential example might be answering the question “Does Essex have any gaps in childcare provision?”
@@ -33,16 +36,19 @@ Use the pattern in this scenario when::
 ## Examples
 This is specific about only showing flood risk by level of risk. It also provides a clear legend to explain what is being shown in the map.
 
-IMAGE HERE
+<a href="images/flood1.png" title="View larger image" target="_blank"><img src="images/flood1.png" /></a>
 
 Providing information and advice to help people deal with the risk.
-IMAGE HERE
+<a href="images/flood2.png" title="View larger image" target="_blank"><img src="images/flood2.png" /></a>
+
 
 This is a view of flood information and risk aimed for planners.
-IMAGE HERE
+<a href="images/flood3.png" title="View larger image" target="_blank"><img src="images/flood3.png" /></a>
+
 
 Another example of flood risk but aimed for residents
-IMAGE HERE
+<a href="images/flood4.png" title="View larger image" target="_blank"><img src="images/flood4.png" /></a>
+
 
 ## Considerations
 - Don’t try to accommodate for multiple users with different needs within one tool or view. This will over complicate the experience. For example, Essex County Council have a ‘check if you are at risk of flooding’ , that  provides different layers of data that might not be applicable or understandable by everyone. This might be better suited to be split into two separate maps or pages, one for the resident and one for professionals (e.g. planners).  
@@ -64,8 +70,11 @@ IMAGE HERE
 
 For any service that requires the user to wait for something, a real-time status and progress check is necessary to be updated about what is happening while they wait for a service to be completed. This can be submitting an application for something to making a report. Providing the status and progress of a transaction will keep people updated and reduce inquiries to check progress.
 
-Development phase: Amber
-Research/evidence: 0
+Development status:<br/>
+<img src="images/pattern_ratings/pattern_rating_1_red.png" width="45" alt="Red rating" />
+
+Research & testing rating:<br/>
+<img src="images/pattern_ratings/research_rating_0.png" height="45" alt="No research" />
 
 IMAGE OF FLOW
 
@@ -125,6 +134,6 @@ IMAGE OF PASSPORT TRACKER PAGE
 <br/>
 
 ## Research and resources
-Guidance on how to design status and progress updates: https://www.nngroup.com/articles/status-tracker-progress-update/
+Guidance on [how to design status trackers and progress updates](https://www.nngroup.com/articles/status-tracker-progress-update/)
 
 
