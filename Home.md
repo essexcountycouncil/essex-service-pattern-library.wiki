@@ -11,6 +11,8 @@ This library is at an early stage of development with the first draft version of
 To navigate this library use the sidebar navigation links.
 
 
+#### This library was created in collaboration with [FutureGov](http://wearefuturegov.com)
+
 
 ### What we mean by ‘service patterns’
 
@@ -41,6 +43,3 @@ Read about our work:
 [Mapping common service design patterns](https://servicedesign.blog.essex.gov.uk/2019/04/30/mapping-common-service-design-patterns/)
 
 [Sharing and prioritising our common service patterns](https://servicedesign.blog.essex.gov.uk/2019/05/08/sharing-and-prioritising-our-common-service-patterns/)
-
-
-This library was created in collaboration with [FutureGov](http://wearefuturegov.com)
