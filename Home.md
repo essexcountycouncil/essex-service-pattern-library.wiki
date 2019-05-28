@@ -41,3 +41,6 @@ Read about our work:
 [Mapping common service design patterns](https://servicedesign.blog.essex.gov.uk/2019/04/30/mapping-common-service-design-patterns/)
 
 [Sharing and prioritising our common service patterns](https://servicedesign.blog.essex.gov.uk/2019/05/08/sharing-and-prioritising-our-common-service-patterns/)
+
+
+This library was created in collaboration with [FutureGov](http://wearefuturegov.com)
