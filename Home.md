@@ -44,4 +44,4 @@ Read about our work:
 
 [Sharing and prioritising our common service patterns](https://servicedesign.blog.essex.gov.uk/2019/05/08/sharing-and-prioritising-our-common-service-patterns/)
 
-![testing](/blob/master/images/testing.png)
+![testing](https://github.com/essexcountycouncil/essex-service-pattern-library/tree/master/images/testing.png)
