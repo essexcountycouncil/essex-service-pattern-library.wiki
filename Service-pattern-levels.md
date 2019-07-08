@@ -6,7 +6,7 @@ We identified and defined three levels of service patterns:
 - Building Blocks - Level 2 
 - Building Blocks  - Level 3
 
-<img src="images/patternlevel1.png" alt="How the pattern levels work" width="500" />
+<img src="https://github.com/essexcountycouncil/essex-service-pattern-library/blob/master/images/Service Patterns - Levels.png" alt="How the pattern levels work" width="500" />
 
 ### Service Pattern (Level 1)
 
