@@ -19,7 +19,7 @@
 
 [Request something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/request-something)
 
-[Update something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/update-something)
+[Pay something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/pay-something)
 
 ***
 
@@ -29,7 +29,7 @@
 
 [Send something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/send-something)
 
-[Pay something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/pay-something)
+[Update something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/update-something)
 
 ***
 
