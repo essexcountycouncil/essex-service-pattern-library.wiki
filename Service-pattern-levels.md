@@ -20,7 +20,7 @@ The Service Patterns (Level 1) we identified are:
 - request something 
 - apply for something 
 - book something 
-- update something 
+- pay for something 
 
 ### Building Blocks (Level 2)
 
@@ -30,7 +30,7 @@ The Building Blocks (Level 2) we identified are:
 
 - fill in something 
 - send something 
-- pay for something 
+- update something 
 
 ### Building Blocks (Level 3)
 
