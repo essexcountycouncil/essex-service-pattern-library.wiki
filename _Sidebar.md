@@ -29,7 +29,7 @@
 
 [Send something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/send-something)
 
-[Update something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/update-something)
+<!---[Update something](https://github.com/wearefuturegov/essex-service-pattern-library/wiki/update-something)--->
 
 ***
 
