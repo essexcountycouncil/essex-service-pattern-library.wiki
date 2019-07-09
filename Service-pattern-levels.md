@@ -30,7 +30,7 @@ The Building Blocks (Level 2) we identified are:
 
 - fill in something 
 - send something 
-- update something 
+<!--- - update something --->
 
 ### Building Blocks (Level 3)
 
